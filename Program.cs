@@ -62,7 +62,7 @@ class Program
             Curso = "TI"
         };
 
-        // LISTA DE EVENTOS (🔥 MELHORADO)
+        // LISTA DE EVENTOS
         List<Evento> eventos = new List<Evento>
         {
             new Evento { Nome = "IA no Futuro", Tipo = "Palestra", Data = "Segunda 10:00", Local = "Auditório", TemLibras = true },
@@ -70,8 +70,6 @@ class Program
             new Evento { Nome = "Cyber Segurança", Tipo = "Workshop", Data = "Quinta 16:00", Local = "Auditório", TemLibras = true },
             new Evento { Nome = "Competição C#", Tipo = "Competição", Data = "Sábado 10:00", Local = "Lab 1", TemLibras = false }
         };
-
-        // 🔥 LINQ - FILTRAR EVENTOS COM LIBRAS
         var eventosLibras = eventos.Where(e => e.TemLibras);
 
         Console.WriteLine("\n📢 Eventos com acessibilidade em Libras:");
@@ -80,7 +78,7 @@ class Program
             Console.WriteLine($"- {e.Nome}");
         }
 
-        // 🔥 LINQ - BUSCAR EVENTO ESPECÍFICO
+        //  LINQ PARA BUSCAR EVENTO ESPECÍFICO
         var eventoEscolhido = eventos.FirstOrDefault(e => e.Nome == "IA no Futuro");
 
         // INSCRIÇÃO
