@@ -1,0 +1,14 @@
+C:\Users\Guga\OneDrive\Documentos\PIM V\bin\Debug\net10.0\PIM V.exe
+C:\Users\Guga\OneDrive\Documentos\PIM V\bin\Debug\net10.0\PIM V.deps.json
+C:\Users\Guga\OneDrive\Documentos\PIM V\bin\Debug\net10.0\PIM V.runtimeconfig.json
+C:\Users\Guga\OneDrive\Documentos\PIM V\bin\Debug\net10.0\PIM V.dll
+C:\Users\Guga\OneDrive\Documentos\PIM V\bin\Debug\net10.0\PIM V.pdb
+C:\Users\Guga\OneDrive\Documentos\PIM V\obj\Debug\net10.0\PIM V.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Guga\OneDrive\Documentos\PIM V\obj\Debug\net10.0\PIM V.AssemblyInfoInputs.cache
+C:\Users\Guga\OneDrive\Documentos\PIM V\obj\Debug\net10.0\PIM V.AssemblyInfo.cs
+C:\Users\Guga\OneDrive\Documentos\PIM V\obj\Debug\net10.0\PIM V.csproj.CoreCompileInputs.cache
+C:\Users\Guga\OneDrive\Documentos\PIM V\obj\Debug\net10.0\PIM V.dll
+C:\Users\Guga\OneDrive\Documentos\PIM V\obj\Debug\net10.0\refint\PIM V.dll
+C:\Users\Guga\OneDrive\Documentos\PIM V\obj\Debug\net10.0\PIM V.pdb
+C:\Users\Guga\OneDrive\Documentos\PIM V\obj\Debug\net10.0\PIM V.genruntimeconfig.cache
+C:\Users\Guga\OneDrive\Documentos\PIM V\obj\Debug\net10.0\ref\PIM V.dll

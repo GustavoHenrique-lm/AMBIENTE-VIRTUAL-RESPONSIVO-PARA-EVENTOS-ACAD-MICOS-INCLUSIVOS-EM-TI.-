@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Área do Participante</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="icon comput.ico" type="image/x-icon">
+</head>
+<body>
+<header>
+    <p><img src="laptop_4501976.png" alt="Logo do Universo TI" width="300px"></p>
+    <h1>Universo TI</h1>
+    <p>Inclusão • Tecnologia • Acessibilidade</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="index.html">Eventos</a>
+    <a href="index.html">Inscrição</a>
+    <a href="libras.html">Libras</a>
+    <a href="comunicacao.html">Comunicação</a>
+    <a href="#participante">Área do Participante</a>
+</nav>
+<section id="participante" class="container participante">
+
+    <h1 class="participante">Área do Participante</h1>
+    <p class="descricao">Acompanhe suas inscrições e acesse seus certificados com acessibilidade.</p>
+
+    <div class="painel-participante">
+
+        <!-- PERFIL -->
+        <div class="perfil-box">
+            <div>
+                <h3>Gustavo Henrique de Andrade Lima</h3>
+                <p>Participante ativo</p>
+            </div>
+        </div>
+
+        <!-- INSCRIÇÕES -->
+        <div class="card-participante">
+            <h3>📅 Suas Inscrições</h3>
+            <ul>
+                <li>IA no Futuro <span class="status ativo">✅​ Confirmado</span></li>
+                <li>Competição de programação em C# <span class="status pendente">Pendente...</span></li>
+            </ul>
+        </div>
+
+        <!-- CERTIFICADO -->
+        <div class="card-participante">
+            <h3>Certificados</h3>
+            <p>Seus certificados estarão disponíveis após 7 dias depois de concluir algum evento.</p>
+            <button class="btn">Gerar Certificado</button>
+        </div>
+
+        <!-- LIBRAS -->
+        <div class="card-participante libras">
+            <h3>♿ Acessibilidade em Libras</h3>
+            <p>Conteúdos disponíveis em língua de sinais para melhor inclusão.</p>
+            <button class="btn-secundario"><a href="libras.html">Ver conteúdo em Libras</a></button>
+        </div>
+
+    </div>
+
+</section>
+<!-- VLibras -->
+<div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+        <div class="vw-plugin-top-wrapper"></div>
+    </div>
+</div>
+
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+</script>
+<footer>
+    <p>© 2026 Universo TI | Inclusivo</p>
+</footer>
+</body>
+</html>

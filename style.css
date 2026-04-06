@@ -1,0 +1,203 @@
+/* Corpo do texto */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: linear-gradient(90deg, #81a4d6, #d3d5d7);
+}
+/* Cabeçalho */
+header {
+    background: linear-gradient(90deg, #767b82, #1976d2);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+/* MENU */
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #c01543;
+    flex-wrap: wrap;
+}
+nav a {
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+nav a:hover {
+    background-color: #0d47a1;
+}
+/* Classes */
+.container {
+    padding: 30px;
+}
+.destaque {
+    text-align: center;
+    background: linear-gradient(90deg, #e0e2e5, #87b3e0);
+    margin: 20px;
+    border-radius: 10px;
+}
+.imagem {
+    display: block;
+    margin: 0 auto;
+}
+/* CARDS */
+.cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+.card {
+    background: linear-gradient(90deg, #e78080, #8bb3db);
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    min-width: 200px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+/* TEXTO */
+.texto {
+    line-height: 1.6;
+}
+/* FORM */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+#inscricao {
+    text-align: center;
+}
+#inscricao form {
+    align-items: center;
+    margin: 0 auto;
+}
+form input {
+    margin-bottom: 10px;
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+/* BOTÕES */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px;
+    background: #0d47a1;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+.btn:hover {
+    background: #1976d2;
+}
+.btn-secundario {
+    margin-top: 10px;
+    padding: 10px;
+    background: #bbdefb;
+    color: #0d47a1;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn-secundario:hover {
+    background: #90caf9;
+}
+/* LIBRAS */
+.libras {
+    background: linear-gradient(90deg, #6e9fe3, #d3d5d7);
+    border-radius: 10px;
+    border-left: 5px solid #0d47a1;
+}
+.libras-box {
+    background: linear-gradient(90deg, #e78080, #8bb3db);
+    padding: 20px;
+    margin: 15px 0;
+    border-radius: 8px;
+    text-align: center;
+}
+.participante {
+    background: linear-gradient(135deg, #f5faff, #ffffff);
+    border-radius: 15px;
+    padding: 30px;
+    margin: 20px;
+    text-align: center;
+}
+.descricao {
+    margin-bottom: 20px;
+    color: #555;
+}
+.painel-participante {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.perfil-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: #e3f2fd;
+    padding: 15px;
+    border-radius: 10px;
+    margin: auto;
+    width: 300px; /* ou o tamanho que quiser */
+}
+
+.card-participante {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+.card-participante:hover {
+    transform: translateY(-5px);
+}
+/* LISTAS */
+.card-participante ul {
+    padding-left: 20px;
+}
+
+.card-participante li {
+    margin-bottom: 10px;
+}
+.status {
+    margin-left: 10px;
+    padding: 3px 8px;
+    border-radius: 15px;
+    font-size: 12px;
+}
+.ativo {
+    background: #c8e6c9;
+    color: #2e7d32;
+}
+.pendente {
+    background: #fff3cd;
+    color: #856404;
+}
+/* Direitos autorais */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(90deg, #767b82, #1976d2);
+    color: white;
+}
+/* RESPONSIVO */
+@media (max-width: 768px) {
+
+    .cards {
+        flex-direction: column;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .perfil-box {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
